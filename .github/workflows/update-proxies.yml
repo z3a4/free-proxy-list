@@ -61,13 +61,10 @@ jobs:
       - uses: stefanzweifel/git-auto-commit-action@v5
         with:
           commit_message: ${{ steps.msg.outputs.message }}
-          file_pattern: |
-            proxies/unchecked/*.txt
-            proxies/checked/**/*.txt
-            proxies/checked/**/*.json
-            proxies/**/*.json
-            stats/*.json
-            README.md
+          # Must be a single line: the action only reads the first line of file_pattern.
+          # Previously only proxies/unchecked/*.txt was committed, so checked lists,
+          # JSON files, stats and README counts stayed stale since 2026-08-23.
+          file_pattern: "proxies stats README.md"
 
       # Runs at the end so a hop whose next-tick dispatch failed is restarted right away.
       - name: Ensure schedule tick chain is alive
