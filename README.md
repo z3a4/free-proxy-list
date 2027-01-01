@@ -44,6 +44,10 @@ https://raw.githubusercontent.com/cyberh4ck3r/free-proxy-list/main/proxies/unche
 | **Elite proxies** | `anonymity == elite` | `236` | [TXT](https://raw.githubusercontent.com/cyberh4ck3r/free-proxy-list/main/proxies/checked/anonymity/elite/elite-proxies.txt) | [JSON](https://raw.githubusercontent.com/cyberh4ck3r/free-proxy-list/main/proxies/checked/anonymity/elite/elite-proxies.json) |
 
 
+## scheduling
+github's built-in `schedule` trigger is unreliable (runs arrive hours late or are dropped), so the 30-minute cadence is driven by [`schedule-tick.yml`](.github/workflows/schedule-tick.yml), which waits in the `proxy-tick` environment's wait timer and dispatches the update plus the next hop. the `schedule` trigger stays as a fallback. setup and details: [`.github/SCHEDULING.md`](.github/SCHEDULING.md).
+
+
 ## notes
 for educational purposes only. i do not own or manage any of these proxies.
 

@@ -1,15 +1,28 @@
 name: Update Proxies
 
+# Triggers:
+# - workflow_dispatch: sent every 30 minutes by schedule-tick.yml (the reliable clock).
+# - schedule: GitHub's built-in cron, kept only as a fallback/watchdog. GitHub often delays
+#   or drops scheduled runs (hours late, mostly missing), so it is not relied on for the
+#   30-minute cadence anymore.
+
 on:
   schedule:
-    - cron: "*/30 * * * *"
+    - cron: "7,37 * * * *"
   workflow_dispatch:
+
+# Never run two updates at once. Extra triggers are harmless: a newer pending run replaces
+# an older pending one and only one update runs at a time.
+concurrency:
+  group: update-proxies
+  cancel-in-progress: false
 
 jobs:
   update:
     runs-on: ubuntu-latest
     permissions:
       contents: write
+      actions: write   # restart the schedule-tick chain if it stopped
     steps:
       - uses: actions/checkout@v4
         with:
@@ -55,3 +68,26 @@ jobs:
             proxies/**/*.json
             stats/*.json
             README.md
+
+      # Runs at the end so a hop whose next-tick dispatch failed is restarted right away.
+      - name: Ensure schedule tick chain is alive
+        if: always()
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          runs_api="repos/$GITHUB_REPOSITORY/actions/workflows/schedule-tick.yml/runs?per_page=20"
+          if ! active=$(gh api "$runs_api" --jq '[.workflow_runs[] | select(.status != "completed")] | length'); then
+            exit 0
+          fi
+          echo "active schedule-tick runs: $active"
+          if [ "$active" -gt 0 ]; then exit 0; fi
+          if ! succeeded=$(gh api "$runs_api" --jq '[.workflow_runs[] | select(.conclusion == "success")] | length'); then
+            exit 0
+          fi
+          if [ "$succeeded" -eq 0 ]; then
+            echo "schedule-tick has no successful run yet (environment not configured); not auto-starting"
+            exit 0
+          fi
+          gh api -X POST "repos/$GITHUB_REPOSITORY/actions/workflows/schedule-tick.yml/dispatches" -f ref=main
+          echo "schedule-tick chain was stopped; dispatched a new hop"
