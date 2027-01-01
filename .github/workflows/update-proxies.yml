@@ -38,9 +38,9 @@ jobs:
       - name: Fetch proxies
         run: node scripts/fetch-proxies.mjs
 
-      - name: Health check + filter (fast/stable/elite)
+      - name: Health check + filter (fast/elite)
         run: node scripts/check-proxies.mjs
-        timeout-minutes: 20
+        timeout-minutes: 10
 
       - name: Update README counts
         run: node scripts/update-readme-counts.mjs
@@ -53,18 +53,17 @@ jobs:
           S4=$(wc -l < proxies/unchecked/socks4-proxies.txt 2>/dev/null || wc -l < socks4-proxies.txt 2>/dev/null || echo 0)
           S5=$(wc -l < proxies/unchecked/socks5-proxies.txt 2>/dev/null || wc -l < socks5-proxies.txt 2>/dev/null || echo 0)
           FAST=$(wc -l < proxies/checked/latency/fast/fast-proxies.txt 2>/dev/null || echo 0)
-          STABLE=$(wc -l < proxies/checked/stability/stable/stable-proxies.txt 2>/dev/null || echo 0)
           ELITE=$(wc -l < proxies/checked/anonymity/elite/elite-proxies.txt 2>/dev/null || echo 0)
           HEALTHY=$(wc -l < proxies/checked/all/all-proxies.txt 2>/dev/null || echo 0)
-          echo "message=update proxy lists - HTTP: $HTTP, HTTPS: $HTTPS, SOCKS4: $S4, SOCKS5: $S5 | healthy: $HEALTHY, fast: $FAST, stable: $STABLE, elite: $ELITE" >> $GITHUB_OUTPUT
+          echo "message=update proxy lists - HTTP: $HTTP, HTTPS: $HTTPS, SOCKS4: $S4, SOCKS5: $S5 | healthy: $HEALTHY, fast: $FAST, elite: $ELITE" >> $GITHUB_OUTPUT
 
       - uses: stefanzweifel/git-auto-commit-action@v5
         with:
           commit_message: ${{ steps.msg.outputs.message }}
           # Must be a single line: the action only reads the first line of file_pattern.
           # Previously only proxies/unchecked/*.txt was committed, so checked lists,
-          # JSON files, stats and README counts stayed stale since 2026-08-23.
-          file_pattern: "proxies stats README.md"
+          # JSON files and README counts stayed stale since 2026-08-23.
+          file_pattern: "proxies README.md"
 
       # Runs at the end so a hop whose next-tick dispatch failed is restarted right away.
       - name: Ensure schedule tick chain is alive

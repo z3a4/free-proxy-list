@@ -20,7 +20,6 @@ const counts = {
   socks4: countLines(join(ROOT, "proxies/checked/protocols/socks4/socks4-proxies.txt")),
   socks5: countLines(join(ROOT, "proxies/checked/protocols/socks5/socks5-proxies.txt")),
   fast: countLines(join(ROOT, "proxies/checked/latency/fast/fast-proxies.txt")),
-  stable: countLines(join(ROOT, "proxies/checked/stability/stable/stable-proxies.txt")),
   elite: countLines(join(ROOT, "proxies/checked/anonymity/elite/elite-proxies.txt")),
 }
 
@@ -33,7 +32,6 @@ const want = {
   "SOCKS4 healthy": counts.socks4,
   "SOCKS5 healthy": counts.socks5,
   "Fast proxies": counts.fast,
-  "Stable proxies": counts.stable,
   "Elite proxies": counts.elite,
 }
 lines = lines.map(line => {

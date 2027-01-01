@@ -4,8 +4,9 @@
 [![License](https://img.shields.io/github/license/z3a4/free-proxy-list)](LICENSE)
 [![Last commit](https://img.shields.io/github/last-commit/z3a4/free-proxy-list)](https://github.com/z3a4/free-proxy-list/commits/main)
 
-Automatically updated free proxy lists from multiple public sources. Lists are health-checked
-every 30 minutes and filtered by speed, stability, and anonymity.
+Automatically updated free proxy lists from multiple public sources. Every proxy is checked
+for connectivity every 30 minutes; only working proxies are kept, filtered by speed and
+anonymity.
 
 ## Verified proxies
 
@@ -19,7 +20,6 @@ Health-checked lists. `TXT` contains one `host:port` per line, `JSON` contains f
 | **SOCKS4 healthy** | SOCKS4 | `0` | [TXT](https://raw.githubusercontent.com/z3a4/free-proxy-list/main/proxies/checked/protocols/socks4/socks4-proxies.txt) | [JSON](https://raw.githubusercontent.com/z3a4/free-proxy-list/main/proxies/checked/protocols/socks4/socks4-proxies.json) |
 | **SOCKS5 healthy** | SOCKS5 | `0` | [TXT](https://raw.githubusercontent.com/z3a4/free-proxy-list/main/proxies/checked/protocols/socks5/socks5-proxies.txt) | [JSON](https://raw.githubusercontent.com/z3a4/free-proxy-list/main/proxies/checked/protocols/socks5/socks5-proxies.json) |
 | **Fast proxies** | `latency <= 1000ms` | `119` | [TXT](https://raw.githubusercontent.com/z3a4/free-proxy-list/main/proxies/checked/latency/fast/fast-proxies.txt) | [JSON](https://raw.githubusercontent.com/z3a4/free-proxy-list/main/proxies/checked/latency/fast/fast-proxies.json) |
-| **Stable proxies** | `consecutiveSuccesses >= 2` | `0` | [TXT](https://raw.githubusercontent.com/z3a4/free-proxy-list/main/proxies/checked/stability/stable/stable-proxies.txt) | [JSON](https://raw.githubusercontent.com/z3a4/free-proxy-list/main/proxies/checked/stability/stable/stable-proxies.json) |
 | **Elite proxies** | `anonymity == elite` | `287` | [TXT](https://raw.githubusercontent.com/z3a4/free-proxy-list/main/proxies/checked/anonymity/elite/elite-proxies.txt) | [JSON](https://raw.githubusercontent.com/z3a4/free-proxy-list/main/proxies/checked/anonymity/elite/elite-proxies.json) |
 
 ### Quick use
