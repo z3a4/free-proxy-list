@@ -10,8 +10,8 @@
 
 ```bash
 npm install
-npm run fetch   # scrape raw lists -> http-proxies.txt etc.
-npm run check   # health-check (needs proxies) -> proxies/**/*.txt|json|csv
+npm run fetch   # scrape raw lists -> proxies/unchecked/*.txt
+npm run check   # health-check -> proxies/checked/**/*.txt and *.json
 # dry-run with limited proxies:
 CHECK_LIMIT=30 npm run check
 ```
