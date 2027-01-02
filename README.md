@@ -14,13 +14,13 @@ Health-checked lists. `TXT` contains one `host:port` per line, `JSON` contains f
 
 | List | Filter | Count | TXT | JSON |
 | --- | --- | --- | --- | --- |
-| **All healthy** | healthy only | `527` | [TXT](https://raw.githubusercontent.com/z3a4/free-proxy-list/main/proxies/checked/all/all-proxies.txt) | [JSON](https://raw.githubusercontent.com/z3a4/free-proxy-list/main/proxies/checked/all/all-proxies.json) |
-| **HTTP healthy** | HTTP | `441` | [TXT](https://raw.githubusercontent.com/z3a4/free-proxy-list/main/proxies/checked/protocols/http/http-proxies.txt) | [JSON](https://raw.githubusercontent.com/z3a4/free-proxy-list/main/proxies/checked/protocols/http/http-proxies.json) |
-| **HTTPS healthy** | HTTPS | `86` | [TXT](https://raw.githubusercontent.com/z3a4/free-proxy-list/main/proxies/checked/protocols/https/https-proxies.txt) | [JSON](https://raw.githubusercontent.com/z3a4/free-proxy-list/main/proxies/checked/protocols/https/https-proxies.json) |
+| **All healthy** | healthy only | `834` | [TXT](https://raw.githubusercontent.com/z3a4/free-proxy-list/main/proxies/checked/all/all-proxies.txt) | [JSON](https://raw.githubusercontent.com/z3a4/free-proxy-list/main/proxies/checked/all/all-proxies.json) |
+| **HTTP healthy** | HTTP | `678` | [TXT](https://raw.githubusercontent.com/z3a4/free-proxy-list/main/proxies/checked/protocols/http/http-proxies.txt) | [JSON](https://raw.githubusercontent.com/z3a4/free-proxy-list/main/proxies/checked/protocols/http/http-proxies.json) |
+| **HTTPS healthy** | HTTPS | `156` | [TXT](https://raw.githubusercontent.com/z3a4/free-proxy-list/main/proxies/checked/protocols/https/https-proxies.txt) | [JSON](https://raw.githubusercontent.com/z3a4/free-proxy-list/main/proxies/checked/protocols/https/https-proxies.json) |
 | **SOCKS4 healthy** | SOCKS4 | `0` | [TXT](https://raw.githubusercontent.com/z3a4/free-proxy-list/main/proxies/checked/protocols/socks4/socks4-proxies.txt) | [JSON](https://raw.githubusercontent.com/z3a4/free-proxy-list/main/proxies/checked/protocols/socks4/socks4-proxies.json) |
 | **SOCKS5 healthy** | SOCKS5 | `0` | [TXT](https://raw.githubusercontent.com/z3a4/free-proxy-list/main/proxies/checked/protocols/socks5/socks5-proxies.txt) | [JSON](https://raw.githubusercontent.com/z3a4/free-proxy-list/main/proxies/checked/protocols/socks5/socks5-proxies.json) |
-| **Fast proxies** | `latency <= 1000ms` | `131` | [TXT](https://raw.githubusercontent.com/z3a4/free-proxy-list/main/proxies/checked/latency/fast/fast-proxies.txt) | [JSON](https://raw.githubusercontent.com/z3a4/free-proxy-list/main/proxies/checked/latency/fast/fast-proxies.json) |
-| **Elite proxies** | `anonymity == elite` | `527` | [TXT](https://raw.githubusercontent.com/z3a4/free-proxy-list/main/proxies/checked/anonymity/elite/elite-proxies.txt) | [JSON](https://raw.githubusercontent.com/z3a4/free-proxy-list/main/proxies/checked/anonymity/elite/elite-proxies.json) |
+| **Fast proxies** | `latency <= 1000ms` | `130` | [TXT](https://raw.githubusercontent.com/z3a4/free-proxy-list/main/proxies/checked/latency/fast/fast-proxies.txt) | [JSON](https://raw.githubusercontent.com/z3a4/free-proxy-list/main/proxies/checked/latency/fast/fast-proxies.json) |
+| **Elite proxies** | `anonymity == elite` | `834` | [TXT](https://raw.githubusercontent.com/z3a4/free-proxy-list/main/proxies/checked/anonymity/elite/elite-proxies.txt) | [JSON](https://raw.githubusercontent.com/z3a4/free-proxy-list/main/proxies/checked/anonymity/elite/elite-proxies.json) |
 
 ### Quick use
 
