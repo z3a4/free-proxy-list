@@ -1,1568 +1,1316 @@
 [
   {
-    "proxy": "34.221.23.6:80",
-    "host": "34.221.23.6",
-    "port": 80,
-    "protocol": "http",
-    "latencyMs": 41,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:50.661Z"
-  },
-  {
-    "proxy": "16.146.109.84:10417",
-    "host": "16.146.109.84",
-    "port": 10417,
-    "protocol": "http",
-    "latencyMs": 43,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:41.302Z"
-  },
-  {
-    "proxy": "44.249.13.48:3128",
-    "host": "44.249.13.48",
-    "port": 3128,
-    "protocol": "http",
-    "latencyMs": 43,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:51.447Z"
-  },
-  {
-    "proxy": "34.221.23.6:3128",
-    "host": "34.221.23.6",
-    "port": 3128,
-    "protocol": "http",
-    "latencyMs": 44,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:50.662Z"
-  },
-  {
-    "proxy": "138.68.60.8:8080",
-    "host": "138.68.60.8",
-    "port": 8080,
-    "protocol": "http",
-    "latencyMs": 82,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:41.260Z"
-  },
-  {
-    "proxy": "18.217.248.118:49011",
-    "host": "18.217.248.118",
-    "port": 49011,
-    "protocol": "http",
-    "latencyMs": 111,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:42.779Z"
-  },
-  {
     "proxy": "18.217.248.118:49676",
     "host": "18.217.248.118",
     "port": 49676,
     "protocol": "http",
-    "latencyMs": 111,
+    "latencyMs": 42,
     "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:42.782Z"
-  },
-  {
-    "proxy": "18.224.94.46:10366",
-    "host": "18.224.94.46",
-    "port": 10366,
-    "protocol": "http",
-    "latencyMs": 119,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:42.823Z"
-  },
-  {
-    "proxy": "18.222.28.236:56622",
-    "host": "18.222.28.236",
-    "port": 56622,
-    "protocol": "http",
-    "latencyMs": 121,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:42.817Z"
-  },
-  {
-    "proxy": "18.224.94.46:48035",
-    "host": "18.224.94.46",
-    "port": 48035,
-    "protocol": "http",
-    "latencyMs": 121,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:42.851Z"
-  },
-  {
-    "proxy": "18.222.28.236:54534",
-    "host": "18.222.28.236",
-    "port": 54534,
-    "protocol": "http",
-    "latencyMs": 124,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:42.816Z"
-  },
-  {
-    "proxy": "78.12.20.171:8080",
-    "host": "78.12.20.171",
-    "port": 8080,
-    "protocol": "http",
-    "latencyMs": 124,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:55.073Z"
-  },
-  {
-    "proxy": "78.12.136.220:57383",
-    "host": "78.12.136.220",
-    "port": 57383,
-    "protocol": "http",
-    "latencyMs": 127,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:55.076Z"
-  },
-  {
-    "proxy": "18.222.231.188:41574",
-    "host": "18.222.231.188",
-    "port": 41574,
-    "protocol": "http",
-    "latencyMs": 128,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:42.799Z"
-  },
-  {
-    "proxy": "78.12.136.220:15713",
-    "host": "78.12.136.220",
-    "port": 15713,
-    "protocol": "http",
-    "latencyMs": 128,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:55.072Z"
+    "lastChecked": "2027-01-02T05:18:49.627Z"
   },
   {
     "proxy": "18.224.94.46:42945",
     "host": "18.224.94.46",
     "port": 42945,
     "protocol": "http",
-    "latencyMs": 129,
+    "latencyMs": 46,
     "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:42.841Z"
+    "lastChecked": "2027-01-02T05:18:49.696Z"
   },
   {
-    "proxy": "18.222.231.188:51328",
-    "host": "18.222.231.188",
-    "port": 51328,
+    "proxy": "18.217.248.118:49011",
+    "host": "18.217.248.118",
+    "port": 49011,
     "protocol": "http",
-    "latencyMs": 135,
+    "latencyMs": 48,
     "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:42.822Z"
+    "lastChecked": "2027-01-02T05:18:49.633Z"
   },
   {
-    "proxy": "5.161.103.41:88",
-    "host": "5.161.103.41",
-    "port": 88,
+    "proxy": "18.224.94.46:10366",
+    "host": "18.224.94.46",
+    "port": 10366,
     "protocol": "http",
-    "latencyMs": 135,
+    "latencyMs": 48,
     "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:53.788Z"
-  },
-  {
-    "proxy": "15.223.187.219:14011",
-    "host": "15.223.187.219",
-    "port": 14011,
-    "protocol": "http",
-    "latencyMs": 137,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:41.359Z"
-  },
-  {
-    "proxy": "23.247.136.248:80",
-    "host": "23.247.136.248",
-    "port": 80,
-    "protocol": "http",
-    "latencyMs": 138,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:49.886Z"
-  },
-  {
-    "proxy": "35.183.78.223:4643",
-    "host": "35.183.78.223",
-    "port": 4643,
-    "protocol": "http",
-    "latencyMs": 145,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:50.918Z"
-  },
-  {
-    "proxy": "209.97.150.167:3128",
-    "host": "209.97.150.167",
-    "port": 3128,
-    "protocol": "http",
-    "latencyMs": 146,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:48.440Z"
-  },
-  {
-    "proxy": "35.183.78.223:11826",
-    "host": "35.183.78.223",
-    "port": 11826,
-    "protocol": "http",
-    "latencyMs": 148,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:50.883Z"
-  },
-  {
-    "proxy": "44.200.234.67:20759",
-    "host": "44.200.234.67",
-    "port": 20759,
-    "protocol": "http",
-    "latencyMs": 148,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:51.547Z"
-  },
-  {
-    "proxy": "64.188.29.191:8080",
-    "host": "64.188.29.191",
-    "port": 8080,
-    "protocol": "http",
-    "latencyMs": 148,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:54.640Z"
-  },
-  {
-    "proxy": "34.229.190.39:33532",
-    "host": "34.229.190.39",
-    "port": 33532,
-    "protocol": "http",
-    "latencyMs": 149,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:50.801Z"
-  },
-  {
-    "proxy": "159.65.230.46:8888",
-    "host": "159.65.230.46",
-    "port": 8888,
-    "protocol": "http",
-    "latencyMs": 151,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:41.409Z"
-  },
-  {
-    "proxy": "34.122.187.196:80",
-    "host": "34.122.187.196",
-    "port": 80,
-    "protocol": "http",
-    "latencyMs": 151,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:50.521Z"
-  },
-  {
-    "proxy": "165.154.162.73:8888",
-    "host": "165.154.162.73",
-    "port": 8888,
-    "protocol": "http",
-    "latencyMs": 154,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:41.460Z"
+    "lastChecked": "2027-01-02T05:18:49.688Z"
   },
   {
     "proxy": "35.183.78.223:46113",
     "host": "35.183.78.223",
     "port": 46113,
     "protocol": "http",
-    "latencyMs": 157,
+    "latencyMs": 50,
     "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:50.914Z"
+    "lastChecked": "2027-01-02T05:18:57.731Z"
   },
   {
-    "proxy": "159.65.221.25:80",
-    "host": "159.65.221.25",
-    "port": 80,
+    "proxy": "5.161.103.41:88",
+    "host": "5.161.103.41",
+    "port": 88,
     "protocol": "http",
-    "latencyMs": 158,
+    "latencyMs": 51,
     "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:41.416Z"
+    "lastChecked": "2027-01-02T05:19:00.731Z"
   },
   {
-    "proxy": "44.200.234.67:23271",
-    "host": "44.200.234.67",
-    "port": 23271,
+    "proxy": "18.222.28.236:56622",
+    "host": "18.222.28.236",
+    "port": 56622,
     "protocol": "http",
-    "latencyMs": 159,
+    "latencyMs": 52,
     "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:51.559Z"
+    "lastChecked": "2027-01-02T05:18:49.685Z"
   },
   {
-    "proxy": "198.199.86.11:3128",
+    "proxy": "18.224.94.46:48035",
+    "host": "18.224.94.46",
+    "port": 48035,
+    "protocol": "http",
+    "latencyMs": 52,
+    "anonymity": "elite",
+    "lastChecked": "2027-01-02T05:18:49.737Z"
+  },
+  {
+    "proxy": "35.183.78.223:11826",
+    "host": "35.183.78.223",
+    "port": 11826,
+    "protocol": "http",
+    "latencyMs": 52,
+    "anonymity": "elite",
+    "lastChecked": "2027-01-02T05:18:57.713Z"
+  },
+  {
+    "proxy": "35.183.78.223:4643",
+    "host": "35.183.78.223",
+    "port": 4643,
+    "protocol": "http",
+    "latencyMs": 52,
+    "anonymity": "elite",
+    "lastChecked": "2027-01-02T05:18:57.744Z"
+  },
+  {
+    "proxy": "198.199.86.11:8080",
     "host": "198.199.86.11",
-    "port": 3128,
+    "port": 8080,
     "protocol": "http",
-    "latencyMs": 164,
+    "latencyMs": 57,
     "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:46.646Z"
-  },
-  {
-    "proxy": "198.111.166.184:80",
-    "host": "198.111.166.184",
-    "port": 80,
-    "protocol": "http",
-    "latencyMs": 171,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:46.647Z"
+    "lastChecked": "2027-01-02T05:18:53.832Z"
   },
   {
     "proxy": "159.203.61.169:3128",
     "host": "159.203.61.169",
     "port": 3128,
     "protocol": "http",
-    "latencyMs": 178,
+    "latencyMs": 63,
     "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:41.436Z"
+    "lastChecked": "2027-01-02T05:18:48.697Z"
   },
   {
-    "proxy": "35.183.29.62:39933",
-    "host": "35.183.29.62",
-    "port": 39933,
+    "proxy": "34.229.190.39:33532",
+    "host": "34.229.190.39",
+    "port": 33532,
     "protocol": "http",
-    "latencyMs": 182,
+    "latencyMs": 63,
     "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:50.907Z"
+    "lastChecked": "2027-01-02T05:18:57.450Z"
   },
   {
-    "proxy": "78.14.19.3:8000",
-    "host": "78.14.19.3",
-    "port": 8000,
+    "proxy": "15.223.187.219:14011",
+    "host": "15.223.187.219",
+    "port": 14011,
     "protocol": "http",
-    "latencyMs": 186,
+    "latencyMs": 66,
     "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:55.169Z"
+    "lastChecked": "2027-01-02T05:18:48.669Z"
   },
   {
-    "proxy": "78.14.19.3:50458",
-    "host": "78.14.19.3",
-    "port": 50458,
+    "proxy": "209.97.150.167:3128",
+    "host": "209.97.150.167",
+    "port": 3128,
     "protocol": "http",
-    "latencyMs": 188,
+    "latencyMs": 70,
     "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:55.168Z"
+    "lastChecked": "2027-01-02T05:18:55.157Z"
   },
   {
-    "proxy": "98.94.14.234:56905",
-    "host": "98.94.14.234",
-    "port": 56905,
+    "proxy": "159.65.230.46:8888",
+    "host": "159.65.230.46",
+    "port": 8888,
     "protocol": "http",
-    "latencyMs": 196,
+    "latencyMs": 72,
     "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:57.858Z"
+    "lastChecked": "2027-01-02T05:18:48.707Z"
   },
   {
-    "proxy": "98.94.14.234:52582",
-    "host": "98.94.14.234",
-    "port": 52582,
-    "protocol": "http",
-    "latencyMs": 201,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:57.859Z"
-  },
-  {
-    "proxy": "52.195.147.51:49613",
-    "host": "52.195.147.51",
-    "port": 49613,
-    "protocol": "http",
-    "latencyMs": 216,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:54.250Z"
-  },
-  {
-    "proxy": "12.50.107.216:80",
-    "host": "12.50.107.216",
+    "proxy": "159.65.221.25:80",
+    "host": "159.65.221.25",
     "port": 80,
     "protocol": "http",
-    "latencyMs": 217,
+    "latencyMs": 77,
     "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:37.258Z"
+    "lastChecked": "2027-01-02T05:18:48.711Z"
+  },
+  {
+    "proxy": "198.111.166.184:80",
+    "host": "198.111.166.184",
+    "port": 80,
+    "protocol": "http",
+    "latencyMs": 83,
+    "anonymity": "elite",
+    "lastChecked": "2027-01-02T05:18:53.857Z"
+  },
+  {
+    "proxy": "78.12.20.171:8080",
+    "host": "78.12.20.171",
+    "port": 8080,
+    "protocol": "http",
+    "latencyMs": 113,
+    "anonymity": "elite",
+    "lastChecked": "2027-01-02T05:19:01.975Z"
+  },
+  {
+    "proxy": "16.146.109.84:10417",
+    "host": "16.146.109.84",
+    "port": 10417,
+    "protocol": "http",
+    "latencyMs": 128,
+    "anonymity": "elite",
+    "lastChecked": "2027-01-02T05:18:48.763Z"
+  },
+  {
+    "proxy": "34.221.23.6:80",
+    "host": "34.221.23.6",
+    "port": 80,
+    "protocol": "http",
+    "latencyMs": 128,
+    "anonymity": "elite",
+    "lastChecked": "2027-01-02T05:18:57.512Z"
+  },
+  {
+    "proxy": "34.221.23.6:3128",
+    "host": "34.221.23.6",
+    "port": 3128,
+    "protocol": "http",
+    "latencyMs": 131,
+    "anonymity": "elite",
+    "lastChecked": "2027-01-02T05:18:57.503Z"
+  },
+  {
+    "proxy": "18.222.231.188:51328",
+    "host": "18.222.231.188",
+    "port": 51328,
+    "protocol": "http",
+    "latencyMs": 141,
+    "anonymity": "elite",
+    "lastChecked": "2027-01-02T05:18:49.767Z"
+  },
+  {
+    "proxy": "44.200.234.67:20759",
+    "host": "44.200.234.67",
+    "port": 20759,
+    "protocol": "http",
+    "latencyMs": 147,
+    "anonymity": "elite",
+    "lastChecked": "2027-01-02T05:18:58.810Z"
+  },
+  {
+    "proxy": "78.12.136.220:57383",
+    "host": "78.12.136.220",
+    "port": 57383,
+    "protocol": "http",
+    "latencyMs": 147,
+    "anonymity": "elite",
+    "lastChecked": "2027-01-02T05:19:02.007Z"
+  },
+  {
+    "proxy": "18.222.231.188:41574",
+    "host": "18.222.231.188",
+    "port": 41574,
+    "protocol": "http",
+    "latencyMs": 152,
+    "anonymity": "elite",
+    "lastChecked": "2027-01-02T05:18:49.763Z"
+  },
+  {
+    "proxy": "138.68.60.8:8080",
+    "host": "138.68.60.8",
+    "port": 8080,
+    "protocol": "http",
+    "latencyMs": 160,
+    "anonymity": "elite",
+    "lastChecked": "2027-01-02T05:18:48.736Z"
   },
   {
     "proxy": "50.210.166.34:80",
     "host": "50.210.166.34",
     "port": 80,
     "protocol": "http",
-    "latencyMs": 230,
+    "latencyMs": 161,
     "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:54.050Z"
-  },
-  {
-    "proxy": "78.12.246.254:50625",
-    "host": "78.12.246.254",
-    "port": 50625,
-    "protocol": "http",
-    "latencyMs": 237,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:55.208Z"
-  },
-  {
-    "proxy": "137.66.1.45:80",
-    "host": "137.66.1.45",
-    "port": 80,
-    "protocol": "http",
-    "latencyMs": 238,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:41.403Z"
-  },
-  {
-    "proxy": "78.12.246.254:15879",
-    "host": "78.12.246.254",
-    "port": 15879,
-    "protocol": "http",
-    "latencyMs": 241,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:55.207Z"
-  },
-  {
-    "proxy": "43.213.58.211:25995",
-    "host": "43.213.58.211",
-    "port": 25995,
-    "protocol": "http",
-    "latencyMs": 276,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:51.626Z"
-  },
-  {
-    "proxy": "3.106.248.225:45614",
-    "host": "3.106.248.225",
-    "port": 45614,
-    "protocol": "http",
-    "latencyMs": 284,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:50.331Z"
-  },
-  {
-    "proxy": "3.26.199.107:44096",
-    "host": "3.26.199.107",
-    "port": 44096,
-    "protocol": "http",
-    "latencyMs": 284,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:50.376Z"
-  },
-  {
-    "proxy": "35.180.136.11:80",
-    "host": "35.180.136.11",
-    "port": 80,
-    "protocol": "http",
-    "latencyMs": 285,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:51.009Z"
-  },
-  {
-    "proxy": "43.213.27.38:2020",
-    "host": "43.213.27.38",
-    "port": 2020,
-    "protocol": "http",
-    "latencyMs": 289,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:51.629Z"
-  },
-  {
-    "proxy": "13.209.65.136:14534",
-    "host": "13.209.65.136",
-    "port": 14534,
-    "protocol": "http",
-    "latencyMs": 297,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:41.431Z"
-  },
-  {
-    "proxy": "43.213.72.152:10838",
-    "host": "43.213.72.152",
-    "port": 10838,
-    "protocol": "http",
-    "latencyMs": 300,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:51.650Z"
-  },
-  {
-    "proxy": "43.213.72.152:27463",
-    "host": "43.213.72.152",
-    "port": 27463,
-    "protocol": "http",
-    "latencyMs": 300,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:51.651Z"
-  },
-  {
-    "proxy": "16.163.88.228:80",
-    "host": "16.163.88.228",
-    "port": 80,
-    "protocol": "http",
-    "latencyMs": 309,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:41.568Z"
-  },
-  {
-    "proxy": "13.61.10.120:80",
-    "host": "13.61.10.120",
-    "port": 80,
-    "protocol": "http",
-    "latencyMs": 314,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:41.451Z"
-  },
-  {
-    "proxy": "15.160.16.245:11883",
-    "host": "15.160.16.245",
-    "port": 11883,
-    "protocol": "http",
-    "latencyMs": 315,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:41.535Z"
-  },
-  {
-    "proxy": "54.198.140.56:50750",
-    "host": "54.198.140.56",
-    "port": 50750,
-    "protocol": "http",
-    "latencyMs": 318,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:54.395Z"
+    "lastChecked": "2027-01-02T05:19:01.187Z"
   },
   {
     "proxy": "54.198.140.56:28349",
     "host": "54.198.140.56",
     "port": 28349,
     "protocol": "http",
-    "latencyMs": 319,
+    "latencyMs": 166,
     "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:54.394Z"
+    "lastChecked": "2027-01-02T05:19:01.425Z"
   },
   {
-    "proxy": "115.239.234.43:7302",
-    "host": "115.239.234.43",
-    "port": 7302,
+    "proxy": "78.12.136.220:15713",
+    "host": "78.12.136.220",
+    "port": 15713,
     "protocol": "http",
-    "latencyMs": 321,
+    "latencyMs": 167,
     "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:36.633Z"
+    "lastChecked": "2027-01-02T05:19:02.009Z"
   },
   {
-    "proxy": "16.51.53.116:2428",
-    "host": "16.51.53.116",
-    "port": 2428,
-    "protocol": "http",
-    "latencyMs": 326,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:41.588Z"
-  },
-  {
-    "proxy": "201.165.162.194:999",
-    "host": "201.165.162.194",
-    "port": 999,
-    "protocol": "http",
-    "latencyMs": 327,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:47.080Z"
-  },
-  {
-    "proxy": "13.61.9.143:80",
-    "host": "13.61.9.143",
+    "proxy": "12.50.107.216:80",
+    "host": "12.50.107.216",
     "port": 80,
     "protocol": "http",
-    "latencyMs": 328,
+    "latencyMs": 176,
     "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:41.466Z"
+    "lastChecked": "2027-01-02T05:18:44.283Z"
   },
   {
-    "proxy": "16.51.53.116:3717",
-    "host": "16.51.53.116",
-    "port": 3717,
+    "proxy": "44.200.234.67:23271",
+    "host": "44.200.234.67",
+    "port": 23271,
     "protocol": "http",
-    "latencyMs": 330,
+    "latencyMs": 209,
     "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:41.592Z"
+    "lastChecked": "2027-01-02T05:18:58.876Z"
   },
   {
-    "proxy": "47.129.105.10:11238",
-    "host": "47.129.105.10",
-    "port": 11238,
+    "proxy": "35.180.136.11:80",
+    "host": "35.180.136.11",
+    "port": 80,
     "protocol": "http",
-    "latencyMs": 339,
+    "latencyMs": 214,
     "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:52.510Z"
+    "lastChecked": "2027-01-02T05:18:57.827Z"
   },
   {
-    "proxy": "47.129.105.10:22079",
-    "host": "47.129.105.10",
-    "port": 22079,
+    "proxy": "54.198.140.56:50750",
+    "host": "54.198.140.56",
+    "port": 50750,
     "protocol": "http",
-    "latencyMs": 339,
+    "latencyMs": 224,
     "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:52.539Z"
-  },
-  {
-    "proxy": "18.230.23.72:7703",
-    "host": "18.230.23.72",
-    "port": 7703,
-    "protocol": "http",
-    "latencyMs": 349,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:43.098Z"
-  },
-  {
-    "proxy": "186.73.227.202:999",
-    "host": "186.73.227.202",
-    "port": 999,
-    "protocol": "http",
-    "latencyMs": 349,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:46.519Z"
-  },
-  {
-    "proxy": "18.230.23.72:7013",
-    "host": "18.230.23.72",
-    "port": 7013,
-    "protocol": "http",
-    "latencyMs": 355,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:43.099Z"
-  },
-  {
-    "proxy": "54.253.183.151:443",
-    "host": "54.253.183.151",
-    "port": 443,
-    "protocol": "http",
-    "latencyMs": 356,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:54.434Z"
-  },
-  {
-    "proxy": "34.105.252.3:3128",
-    "host": "34.105.252.3",
-    "port": 3128,
-    "protocol": "http",
-    "latencyMs": 357,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:50.725Z"
-  },
-  {
-    "proxy": "56.228.13.15:57589",
-    "host": "56.228.13.15",
-    "port": 57589,
-    "protocol": "http",
-    "latencyMs": 365,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:54.512Z"
-  },
-  {
-    "proxy": "51.16.4.39:25298",
-    "host": "51.16.4.39",
-    "port": 25298,
-    "protocol": "http",
-    "latencyMs": 370,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:54.249Z"
-  },
-  {
-    "proxy": "51.17.99.116:59306",
-    "host": "51.17.99.116",
-    "port": 59306,
-    "protocol": "http",
-    "latencyMs": 371,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:54.291Z"
-  },
-  {
-    "proxy": "51.16.4.39:55343",
-    "host": "51.16.4.39",
-    "port": 55343,
-    "protocol": "http",
-    "latencyMs": 372,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:54.262Z"
-  },
-  {
-    "proxy": "139.162.78.109:8080",
-    "host": "139.162.78.109",
-    "port": 8080,
-    "protocol": "http",
-    "latencyMs": 381,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:41.564Z"
-  },
-  {
-    "proxy": "43.213.79.120:8060",
-    "host": "43.213.79.120",
-    "port": 8060,
-    "protocol": "http",
-    "latencyMs": 383,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:51.738Z"
-  },
-  {
-    "proxy": "43.213.79.120:53553",
-    "host": "43.213.79.120",
-    "port": 53553,
-    "protocol": "http",
-    "latencyMs": 385,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:51.738Z"
-  },
-  {
-    "proxy": "212.125.21.189:1453",
-    "host": "212.125.21.189",
-    "port": 1453,
-    "protocol": "http",
-    "latencyMs": 387,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:49.035Z"
-  },
-  {
-    "proxy": "161.35.70.249:8080",
-    "host": "161.35.70.249",
-    "port": 8080,
-    "protocol": "http",
-    "latencyMs": 390,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:41.675Z"
-  },
-  {
-    "proxy": "38.63.122.4:999",
-    "host": "38.63.122.4",
-    "port": 999,
-    "protocol": "http",
-    "latencyMs": 391,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:51.713Z"
-  },
-  {
-    "proxy": "134.209.29.120:3128",
-    "host": "134.209.29.120",
-    "port": 3128,
-    "protocol": "http",
-    "latencyMs": 392,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:41.552Z"
-  },
-  {
-    "proxy": "181.143.237.211:8085",
-    "host": "181.143.237.211",
-    "port": 8085,
-    "protocol": "http",
-    "latencyMs": 407,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:44.308Z"
+    "lastChecked": "2027-01-02T05:19:01.485Z"
   },
   {
     "proxy": "63.180.203.233:8008",
     "host": "63.180.203.233",
     "port": 8008,
     "protocol": "http",
-    "latencyMs": 408,
+    "latencyMs": 228,
     "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:54.881Z"
+    "lastChecked": "2027-01-02T05:19:01.729Z"
   },
   {
-    "proxy": "43.216.197.62:31037",
-    "host": "43.216.197.62",
-    "port": 31037,
-    "protocol": "http",
-    "latencyMs": 426,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:51.786Z"
-  },
-  {
-    "proxy": "154.26.238.196:80",
-    "host": "154.26.238.196",
+    "proxy": "23.247.136.248:80",
+    "host": "23.247.136.248",
     "port": 80,
     "protocol": "http",
-    "latencyMs": 434,
+    "latencyMs": 232,
     "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:41.670Z"
+    "lastChecked": "2027-01-02T05:18:56.735Z"
   },
   {
-    "proxy": "13.239.253.213:33039",
-    "host": "13.239.253.213",
-    "port": 33039,
+    "proxy": "15.160.16.245:11883",
+    "host": "15.160.16.245",
+    "port": 11883,
     "protocol": "http",
-    "latencyMs": 440,
+    "latencyMs": 236,
     "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:41.575Z"
+    "lastChecked": "2027-01-02T05:18:48.837Z"
   },
   {
-    "proxy": "138.68.235.51:80",
-    "host": "138.68.235.51",
+    "proxy": "35.183.29.62:39933",
+    "host": "35.183.29.62",
+    "port": 39933,
+    "protocol": "http",
+    "latencyMs": 242,
+    "anonymity": "elite",
+    "lastChecked": "2027-01-02T05:18:57.886Z"
+  },
+  {
+    "proxy": "56.228.13.15:57589",
+    "host": "56.228.13.15",
+    "port": 57589,
+    "protocol": "http",
+    "latencyMs": 248,
+    "anonymity": "elite",
+    "lastChecked": "2027-01-02T05:19:01.531Z"
+  },
+  {
+    "proxy": "13.61.9.143:80",
+    "host": "13.61.9.143",
     "port": 80,
     "protocol": "http",
-    "latencyMs": 443,
+    "latencyMs": 255,
     "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:41.621Z"
+    "lastChecked": "2027-01-02T05:18:48.402Z"
   },
   {
-    "proxy": "37.187.74.125:80",
-    "host": "37.187.74.125",
-    "port": 80,
-    "protocol": "http",
-    "latencyMs": 456,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:51.595Z"
-  },
-  {
-    "proxy": "145.220.227.28:8080",
-    "host": "145.220.227.28",
+    "proxy": "64.188.29.191:8080",
+    "host": "64.188.29.191",
     "port": 8080,
     "protocol": "http",
-    "latencyMs": 465,
+    "latencyMs": 255,
     "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:41.671Z"
+    "lastChecked": "2027-01-02T05:19:01.761Z"
   },
   {
-    "proxy": "23.185.192.66:8181",
-    "host": "23.185.192.66",
-    "port": 8181,
-    "protocol": "http",
-    "latencyMs": 466,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:50.217Z"
-  },
-  {
-    "proxy": "145.220.227.2:3128",
-    "host": "145.220.227.2",
+    "proxy": "44.249.13.48:3128",
+    "host": "44.249.13.48",
     "port": 3128,
     "protocol": "http",
-    "latencyMs": 470,
+    "latencyMs": 257,
     "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:41.676Z"
+    "lastChecked": "2027-01-02T05:18:58.929Z"
   },
   {
-    "proxy": "109.236.88.82:80",
-    "host": "109.236.88.82",
+    "proxy": "13.61.10.120:80",
+    "host": "13.61.10.120",
     "port": 80,
     "protocol": "http",
-    "latencyMs": 475,
+    "latencyMs": 259,
     "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:36.767Z"
+    "lastChecked": "2027-01-02T05:18:48.399Z"
   },
   {
-    "proxy": "38.121.212.134:999",
-    "host": "38.121.212.134",
+    "proxy": "187.245.220.100:999",
+    "host": "187.245.220.100",
     "port": 999,
     "protocol": "http",
-    "latencyMs": 475,
+    "latencyMs": 264,
     "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:51.651Z"
+    "lastChecked": "2027-01-02T05:18:53.834Z"
   },
   {
-    "proxy": "80.74.54.148:3128",
-    "host": "80.74.54.148",
-    "port": 3128,
-    "protocol": "http",
-    "latencyMs": 487,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:56.862Z"
-  },
-  {
-    "proxy": "46.232.249.203:80",
-    "host": "46.232.249.203",
-    "port": 80,
-    "protocol": "http",
-    "latencyMs": 494,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:52.497Z"
-  },
-  {
-    "proxy": "194.150.110.134:80",
-    "host": "194.150.110.134",
-    "port": 80,
-    "protocol": "http",
-    "latencyMs": 496,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:46.812Z"
-  },
-  {
-    "proxy": "181.233.89.119:999",
-    "host": "181.233.89.119",
-    "port": 999,
-    "protocol": "https",
-    "latencyMs": 499,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:49:01.019Z"
-  },
-  {
-    "proxy": "91.107.248.7:80",
-    "host": "91.107.248.7",
-    "port": 80,
-    "protocol": "http",
-    "latencyMs": 502,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:57.382Z"
-  },
-  {
-    "proxy": "16.26.208.68:9508",
-    "host": "16.26.208.68",
-    "port": 9508,
-    "protocol": "http",
-    "latencyMs": 506,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:41.767Z"
-  },
-  {
-    "proxy": "185.85.111.18:80",
-    "host": "185.85.111.18",
-    "port": 80,
-    "protocol": "http",
-    "latencyMs": 518,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:46.668Z"
-  },
-  {
-    "proxy": "77.242.177.57:3128",
-    "host": "77.242.177.57",
-    "port": 3128,
-    "protocol": "http",
-    "latencyMs": 519,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:55.446Z"
-  },
-  {
-    "proxy": "62.220.129.81:8080",
-    "host": "62.220.129.81",
-    "port": 8080,
-    "protocol": "http",
-    "latencyMs": 520,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:54.983Z"
-  },
-  {
-    "proxy": "13.203.208.22:33983",
-    "host": "13.203.208.22",
-    "port": 33983,
-    "protocol": "http",
-    "latencyMs": 533,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:41.662Z"
-  },
-  {
-    "proxy": "13.203.208.22:472",
-    "host": "13.203.208.22",
-    "port": 472,
-    "protocol": "http",
-    "latencyMs": 536,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:41.666Z"
-  },
-  {
-    "proxy": "83.168.74.163:8080",
-    "host": "83.168.74.163",
-    "port": 8080,
-    "protocol": "http",
-    "latencyMs": 537,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:57.044Z"
-  },
-  {
-    "proxy": "79.110.202.131:8081",
-    "host": "79.110.202.131",
-    "port": 8081,
-    "protocol": "http",
-    "latencyMs": 539,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:55.588Z"
-  },
-  {
-    "proxy": "140.238.32.108:3128",
-    "host": "140.238.32.108",
-    "port": 3128,
-    "protocol": "http",
-    "latencyMs": 540,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:41.735Z"
-  },
-  {
-    "proxy": "152.230.215.123:80",
-    "host": "152.230.215.123",
-    "port": 80,
-    "protocol": "http",
-    "latencyMs": 548,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:41.778Z"
-  },
-  {
-    "proxy": "45.15.10.174:3128",
-    "host": "45.15.10.174",
-    "port": 3128,
-    "protocol": "http",
-    "latencyMs": 548,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:52.023Z"
-  },
-  {
-    "proxy": "77.42.95.221:8889",
-    "host": "77.42.95.221",
-    "port": 8889,
-    "protocol": "http",
-    "latencyMs": 548,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:55.484Z"
-  },
-  {
-    "proxy": "13.245.183.150:30739",
-    "host": "13.245.183.150",
-    "port": 30739,
-    "protocol": "http",
-    "latencyMs": 553,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:41.690Z"
-  },
-  {
-    "proxy": "128.199.202.122:8080",
-    "host": "128.199.202.122",
-    "port": 8080,
-    "protocol": "http",
-    "latencyMs": 572,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:40.801Z"
-  },
-  {
-    "proxy": "43.202.114.177:12480",
-    "host": "43.202.114.177",
-    "port": 12480,
-    "protocol": "http",
-    "latencyMs": 572,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:51.900Z"
-  },
-  {
-    "proxy": "52.27.174.25:3128",
-    "host": "52.27.174.25",
-    "port": 3128,
-    "protocol": "http",
-    "latencyMs": 584,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:54.629Z"
-  },
-  {
-    "proxy": "103.68.84.25:8889",
-    "host": "103.68.84.25",
-    "port": 8889,
-    "protocol": "http",
-    "latencyMs": 597,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:37.040Z"
-  },
-  {
-    "proxy": "8.215.101.200:7777",
-    "host": "8.215.101.200",
-    "port": 7777,
-    "protocol": "http",
-    "latencyMs": 602,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:56.833Z"
-  },
-  {
-    "proxy": "103.161.113.42:8889",
-    "host": "103.161.113.42",
-    "port": 8889,
-    "protocol": "http",
-    "latencyMs": 613,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:36.991Z"
-  },
-  {
-    "proxy": "206.135.20.94:999",
-    "host": "206.135.20.94",
+    "proxy": "200.94.24.47:999",
+    "host": "200.94.24.47",
     "port": 999,
     "protocol": "http",
-    "latencyMs": 616,
+    "latencyMs": 273,
     "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:48.654Z"
+    "lastChecked": "2027-01-02T05:18:54.196Z"
   },
   {
-    "proxy": "35.43.85.195:27119",
-    "host": "35.43.85.195",
-    "port": 27119,
+    "proxy": "134.209.29.120:3128",
+    "host": "134.209.29.120",
+    "port": 3128,
     "protocol": "http",
-    "latencyMs": 619,
+    "latencyMs": 276,
     "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:51.470Z"
+    "lastChecked": "2027-01-02T05:18:48.841Z"
   },
   {
-    "proxy": "187.149.229.88:999",
-    "host": "187.149.229.88",
+    "proxy": "18.222.28.236:54534",
+    "host": "18.222.28.236",
+    "port": 54534,
+    "protocol": "http",
+    "latencyMs": 280,
+    "anonymity": "elite",
+    "lastChecked": "2027-01-02T05:18:49.907Z"
+  },
+  {
+    "proxy": "190.94.245.234:8080",
+    "host": "190.94.245.234",
+    "port": 8080,
+    "protocol": "http",
+    "latencyMs": 287,
+    "anonymity": "elite",
+    "lastChecked": "2027-01-02T05:18:53.983Z"
+  },
+  {
+    "proxy": "212.125.21.189:1453",
+    "host": "212.125.21.189",
+    "port": 1453,
+    "protocol": "http",
+    "latencyMs": 287,
+    "anonymity": "elite",
+    "lastChecked": "2027-01-02T05:18:55.653Z"
+  },
+  {
+    "proxy": "161.35.70.249:8080",
+    "host": "161.35.70.249",
+    "port": 8080,
+    "protocol": "http",
+    "latencyMs": 301,
+    "anonymity": "elite",
+    "lastChecked": "2027-01-02T05:18:48.946Z"
+  },
+  {
+    "proxy": "189.202.135.176:999",
+    "host": "189.202.135.176",
     "port": 999,
     "protocol": "http",
-    "latencyMs": 626,
+    "latencyMs": 310,
     "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:46.840Z"
+    "lastChecked": "2027-01-02T05:18:53.945Z"
   },
   {
-    "proxy": "95.66.138.21:8880",
-    "host": "95.66.138.21",
-    "port": 8880,
-    "protocol": "http",
-    "latencyMs": 626,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:58.162Z"
-  },
-  {
-    "proxy": "195.114.209.50:80",
-    "host": "195.114.209.50",
-    "port": 80,
-    "protocol": "http",
-    "latencyMs": 641,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:46.968Z"
-  },
-  {
-    "proxy": "34.81.160.132:80",
-    "host": "34.81.160.132",
-    "port": 80,
-    "protocol": "http",
-    "latencyMs": 643,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:51.311Z"
-  },
-  {
-    "proxy": "197.164.101.10:1981",
-    "host": "197.164.101.10",
-    "port": 1981,
-    "protocol": "http",
-    "latencyMs": 644,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:47.074Z"
-  },
-  {
-    "proxy": "43.202.114.177:23572",
-    "host": "43.202.114.177",
-    "port": 23572,
-    "protocol": "http",
-    "latencyMs": 644,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:51.973Z"
-  },
-  {
-    "proxy": "36.92.199.158:8080",
-    "host": "36.92.199.158",
-    "port": 8080,
-    "protocol": "http",
-    "latencyMs": 645,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:51.686Z"
-  },
-  {
-    "proxy": "189.90.248.95:8080",
-    "host": "189.90.248.95",
-    "port": 8080,
-    "protocol": "http",
-    "latencyMs": 672,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:46.925Z"
-  },
-  {
-    "proxy": "217.154.195.87:8888",
-    "host": "217.154.195.87",
+    "proxy": "165.154.162.73:8888",
+    "host": "165.154.162.73",
     "port": 8888,
     "protocol": "http",
-    "latencyMs": 672,
+    "latencyMs": 314,
     "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:49.833Z"
+    "lastChecked": "2027-01-02T05:18:48.969Z"
   },
   {
-    "proxy": "196.1.93.16:80",
-    "host": "196.1.93.16",
+    "proxy": "137.66.1.45:80",
+    "host": "137.66.1.45",
     "port": 80,
     "protocol": "http",
-    "latencyMs": 676,
+    "latencyMs": 340,
     "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:47.049Z"
+    "lastChecked": "2027-01-02T05:18:48.907Z"
   },
   {
-    "proxy": "139.59.1.14:80",
-    "host": "139.59.1.14",
-    "port": 80,
+    "proxy": "43.213.79.120:8060",
+    "host": "43.213.79.120",
+    "port": 8060,
     "protocol": "http",
-    "latencyMs": 685,
+    "latencyMs": 348,
     "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:41.874Z"
+    "lastChecked": "2027-01-02T05:18:59.008Z"
   },
   {
-    "proxy": "37.230.57.239:999",
-    "host": "37.230.57.239",
-    "port": 999,
+    "proxy": "43.213.72.152:10838",
+    "host": "43.213.72.152",
+    "port": 10838,
     "protocol": "http",
-    "latencyMs": 690,
+    "latencyMs": 349,
     "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:51.850Z"
-  },
-  {
-    "proxy": "170.244.27.143:8888",
-    "host": "170.244.27.143",
-    "port": 8888,
-    "protocol": "http",
-    "latencyMs": 700,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:42.025Z"
-  },
-  {
-    "proxy": "45.245.208.180:8080",
-    "host": "45.245.208.180",
-    "port": 8080,
-    "protocol": "http",
-    "latencyMs": 700,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:52.481Z"
-  },
-  {
-    "proxy": "79.98.32.82:8080",
-    "host": "79.98.32.82",
-    "port": 8080,
-    "protocol": "http",
-    "latencyMs": 711,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:55.888Z"
-  },
-  {
-    "proxy": "201.4.69.19:8080",
-    "host": "201.4.69.19",
-    "port": 8080,
-    "protocol": "http",
-    "latencyMs": 714,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:47.605Z"
-  },
-  {
-    "proxy": "38.156.238.96:999",
-    "host": "38.156.238.96",
-    "port": 999,
-    "protocol": "http",
-    "latencyMs": 714,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:51.933Z"
-  },
-  {
-    "proxy": "100.6.81.109:8888",
-    "host": "100.6.81.109",
-    "port": 8888,
-    "protocol": "http",
-    "latencyMs": 723,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:36.863Z"
-  },
-  {
-    "proxy": "201.4.64.248:8080",
-    "host": "201.4.64.248",
-    "port": 8080,
-    "protocol": "http",
-    "latencyMs": 731,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:47.582Z"
-  },
-  {
-    "proxy": "45.186.23.2:8080",
-    "host": "45.186.23.2",
-    "port": 8080,
-    "protocol": "http",
-    "latencyMs": 740,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:52.292Z"
-  },
-  {
-    "proxy": "139.227.221.198:8085",
-    "host": "139.227.221.198",
-    "port": 8085,
-    "protocol": "http",
-    "latencyMs": 743,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:41.930Z"
-  },
-  {
-    "proxy": "84.36.141.180:1981",
-    "host": "84.36.141.180",
-    "port": 1981,
-    "protocol": "http",
-    "latencyMs": 748,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:57.503Z"
-  },
-  {
-    "proxy": "203.76.222.172:1212",
-    "host": "203.76.222.172",
-    "port": 1212,
-    "protocol": "http",
-    "latencyMs": 760,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:48.798Z"
-  },
-  {
-    "proxy": "164.77.99.83:808",
-    "host": "164.77.99.83",
-    "port": 808,
-    "protocol": "http",
-    "latencyMs": 763,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:42.070Z"
-  },
-  {
-    "proxy": "221.217.55.3:9000",
-    "host": "221.217.55.3",
-    "port": 9000,
-    "protocol": "http",
-    "latencyMs": 764,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:50.281Z"
-  },
-  {
-    "proxy": "78.12.246.160:8082",
-    "host": "78.12.246.160",
-    "port": 8082,
-    "protocol": "http",
-    "latencyMs": 772,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:55.738Z"
-  },
-  {
-    "proxy": "195.62.50.209:8080",
-    "host": "195.62.50.209",
-    "port": 8080,
-    "protocol": "http",
-    "latencyMs": 775,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:47.140Z"
-  },
-  {
-    "proxy": "203.19.38.114:1080",
-    "host": "203.19.38.114",
-    "port": 1080,
-    "protocol": "http",
-    "latencyMs": 783,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:48.411Z"
-  },
-  {
-    "proxy": "78.12.246.160:26757",
-    "host": "78.12.246.160",
-    "port": 26757,
-    "protocol": "http",
-    "latencyMs": 785,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:55.738Z"
-  },
-  {
-    "proxy": "97.74.87.226:80",
-    "host": "97.74.87.226",
-    "port": 80,
-    "protocol": "http",
-    "latencyMs": 797,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:58.351Z"
-  },
-  {
-    "proxy": "103.151.20.131:80",
-    "host": "103.151.20.131",
-    "port": 80,
-    "protocol": "http",
-    "latencyMs": 827,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:37.013Z"
-  },
-  {
-    "proxy": "140.246.125.194:9099",
-    "host": "140.246.125.194",
-    "port": 9099,
-    "protocol": "http",
-    "latencyMs": 828,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:42.023Z"
-  },
-  {
-    "proxy": "179.43.187.120:8080",
-    "host": "179.43.187.120",
-    "port": 8080,
-    "protocol": "http",
-    "latencyMs": 842,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:43.004Z"
-  },
-  {
-    "proxy": "217.198.9.120:80",
-    "host": "217.198.9.120",
-    "port": 80,
-    "protocol": "http",
-    "latencyMs": 843,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:50.048Z"
-  },
-  {
-    "proxy": "103.65.237.92:5678",
-    "host": "103.65.237.92",
-    "port": 5678,
-    "protocol": "http",
-    "latencyMs": 849,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:37.117Z"
-  },
-  {
-    "proxy": "190.144.238.66:8080",
-    "host": "190.144.238.66",
-    "port": 8080,
-    "protocol": "http",
-    "latencyMs": 853,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:47.092Z"
-  },
-  {
-    "proxy": "160.202.146.48:8080",
-    "host": "160.202.146.48",
-    "port": 8080,
-    "protocol": "http",
-    "latencyMs": 857,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:42.175Z"
-  },
-  {
-    "proxy": "182.253.21.26:46977",
-    "host": "182.253.21.26",
-    "port": 46977,
-    "protocol": "http",
-    "latencyMs": 859,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:45.542Z"
-  },
-  {
-    "proxy": "45.4.202.147:999",
-    "host": "45.4.202.147",
-    "port": 999,
-    "protocol": "http",
-    "latencyMs": 860,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:52.703Z"
-  },
-  {
-    "proxy": "15.232.45.244:54261",
-    "host": "15.232.45.244",
-    "port": 54261,
-    "protocol": "http",
-    "latencyMs": 866,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:42.089Z"
-  },
-  {
-    "proxy": "15.232.45.244:40795",
-    "host": "15.232.45.244",
-    "port": 40795,
-    "protocol": "http",
-    "latencyMs": 867,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:42.090Z"
-  },
-  {
-    "proxy": "38.226.243.191:8080",
-    "host": "38.226.243.191",
-    "port": 8080,
-    "protocol": "http",
-    "latencyMs": 882,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:52.147Z"
-  },
-  {
-    "proxy": "38.252.88.250:999",
-    "host": "38.252.88.250",
-    "port": 999,
-    "protocol": "http",
-    "latencyMs": 884,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:52.121Z"
-  },
-  {
-    "proxy": "34.140.137.151:80",
-    "host": "34.140.137.151",
-    "port": 80,
-    "protocol": "http",
-    "latencyMs": 888,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:51.264Z"
-  },
-  {
-    "proxy": "38.226.243.161:8080",
-    "host": "38.226.243.161",
-    "port": 8080,
-    "protocol": "http",
-    "latencyMs": 890,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:52.124Z"
-  },
-  {
-    "proxy": "103.216.51.2:8080",
-    "host": "103.216.51.2",
-    "port": 8080,
-    "protocol": "http",
-    "latencyMs": 897,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:37.136Z"
+    "lastChecked": "2027-01-02T05:18:59.008Z"
   },
   {
     "proxy": "43.213.46.8:34469",
     "host": "43.213.46.8",
     "port": 34469,
     "protocol": "http",
-    "latencyMs": 898,
+    "latencyMs": 350,
     "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:52.245Z"
+    "lastChecked": "2027-01-02T05:18:59.007Z"
   },
   {
-    "proxy": "115.127.31.66:8080",
-    "host": "115.127.31.66",
+    "proxy": "43.213.72.152:27463",
+    "host": "43.213.72.152",
+    "port": 27463,
+    "protocol": "http",
+    "latencyMs": 350,
+    "anonymity": "elite",
+    "lastChecked": "2027-01-02T05:18:59.009Z"
+  },
+  {
+    "proxy": "43.213.27.38:2020",
+    "host": "43.213.27.38",
+    "port": 2020,
+    "protocol": "http",
+    "latencyMs": 355,
+    "anonymity": "elite",
+    "lastChecked": "2027-01-02T05:18:59.012Z"
+  },
+  {
+    "proxy": "43.213.58.211:25995",
+    "host": "43.213.58.211",
+    "port": 25995,
+    "protocol": "http",
+    "latencyMs": 363,
+    "anonymity": "elite",
+    "lastChecked": "2027-01-02T05:18:59.022Z"
+  },
+  {
+    "proxy": "13.209.65.136:14534",
+    "host": "13.209.65.136",
+    "port": 14534,
+    "protocol": "http",
+    "latencyMs": 368,
+    "anonymity": "elite",
+    "lastChecked": "2027-01-02T05:18:48.230Z"
+  },
+  {
+    "proxy": "3.26.199.107:44096",
+    "host": "3.26.199.107",
+    "port": 44096,
+    "protocol": "http",
+    "latencyMs": 371,
+    "anonymity": "elite",
+    "lastChecked": "2027-01-02T05:18:57.353Z"
+  },
+  {
+    "proxy": "37.187.74.125:80",
+    "host": "37.187.74.125",
+    "port": 80,
+    "protocol": "http",
+    "latencyMs": 371,
+    "anonymity": "elite",
+    "lastChecked": "2027-01-02T05:18:58.414Z"
+  },
+  {
+    "proxy": "78.12.246.254:50625",
+    "host": "78.12.246.254",
+    "port": 50625,
+    "protocol": "http",
+    "latencyMs": 371,
+    "anonymity": "elite",
+    "lastChecked": "2027-01-02T05:19:02.261Z"
+  },
+  {
+    "proxy": "78.12.246.254:15879",
+    "host": "78.12.246.254",
+    "port": 15879,
+    "protocol": "http",
+    "latencyMs": 372,
+    "anonymity": "elite",
+    "lastChecked": "2027-01-02T05:19:02.262Z"
+  },
+  {
+    "proxy": "3.106.248.225:45614",
+    "host": "3.106.248.225",
+    "port": 45614,
+    "protocol": "http",
+    "latencyMs": 373,
+    "anonymity": "elite",
+    "lastChecked": "2027-01-02T05:18:57.260Z"
+  },
+  {
+    "proxy": "145.220.227.28:8080",
+    "host": "145.220.227.28",
     "port": 8080,
     "protocol": "http",
-    "latencyMs": 917,
+    "latencyMs": 374,
     "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:37.225Z"
+    "lastChecked": "2027-01-02T05:18:48.967Z"
   },
   {
-    "proxy": "179.43.187.120:1080",
-    "host": "179.43.187.120",
-    "port": 1080,
-    "protocol": "http",
-    "latencyMs": 928,
-    "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:43.019Z"
-  },
-  {
-    "proxy": "182.52.113.84:443",
-    "host": "182.52.113.84",
+    "proxy": "54.253.183.151:443",
+    "host": "54.253.183.151",
     "port": 443,
     "protocol": "http",
-    "latencyMs": 937,
+    "latencyMs": 376,
     "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:45.832Z"
+    "lastChecked": "2027-01-02T05:19:01.637Z"
   },
   {
-    "proxy": "40.177.104.199:4593",
-    "host": "40.177.104.199",
-    "port": 4593,
+    "proxy": "145.220.227.2:3128",
+    "host": "145.220.227.2",
+    "port": 3128,
     "protocol": "http",
-    "latencyMs": 939,
+    "latencyMs": 377,
     "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:52.202Z"
+    "lastChecked": "2027-01-02T05:18:48.971Z"
   },
   {
-    "proxy": "182.253.109.80:8080",
-    "host": "182.253.109.80",
+    "proxy": "16.163.88.228:80",
+    "host": "16.163.88.228",
+    "port": 80,
+    "protocol": "http",
+    "latencyMs": 379,
+    "anonymity": "elite",
+    "lastChecked": "2027-01-02T05:18:49.014Z"
+  },
+  {
+    "proxy": "109.236.88.82:80",
+    "host": "109.236.88.82",
+    "port": 80,
+    "protocol": "http",
+    "latencyMs": 399,
+    "anonymity": "elite",
+    "lastChecked": "2027-01-02T05:18:44.046Z"
+  },
+  {
+    "proxy": "80.74.54.148:3128",
+    "host": "80.74.54.148",
+    "port": 3128,
+    "protocol": "http",
+    "latencyMs": 403,
+    "anonymity": "elite",
+    "lastChecked": "2027-01-02T05:19:04.056Z"
+  },
+  {
+    "proxy": "46.232.249.203:80",
+    "host": "46.232.249.203",
+    "port": 80,
+    "protocol": "http",
+    "latencyMs": 405,
+    "anonymity": "elite",
+    "lastChecked": "2027-01-02T05:18:59.456Z"
+  },
+  {
+    "proxy": "16.51.53.116:3717",
+    "host": "16.51.53.116",
+    "port": 3717,
+    "protocol": "http",
+    "latencyMs": 415,
+    "anonymity": "elite",
+    "lastChecked": "2027-01-02T05:18:49.051Z"
+  },
+  {
+    "proxy": "47.129.105.10:22079",
+    "host": "47.129.105.10",
+    "port": 22079,
+    "protocol": "http",
+    "latencyMs": 415,
+    "anonymity": "elite",
+    "lastChecked": "2027-01-02T05:18:59.521Z"
+  },
+  {
+    "proxy": "47.129.105.10:11238",
+    "host": "47.129.105.10",
+    "port": 11238,
+    "protocol": "http",
+    "latencyMs": 421,
+    "anonymity": "elite",
+    "lastChecked": "2027-01-02T05:18:59.526Z"
+  },
+  {
+    "proxy": "16.26.208.68:9508",
+    "host": "16.26.208.68",
+    "port": 9508,
+    "protocol": "http",
+    "latencyMs": 422,
+    "anonymity": "elite",
+    "lastChecked": "2027-01-02T05:18:49.057Z"
+  },
+  {
+    "proxy": "194.150.110.134:80",
+    "host": "194.150.110.134",
+    "port": 80,
+    "protocol": "http",
+    "latencyMs": 426,
+    "anonymity": "elite",
+    "lastChecked": "2027-01-02T05:18:54.087Z"
+  },
+  {
+    "proxy": "43.216.197.62:31037",
+    "host": "43.216.197.62",
+    "port": 31037,
+    "protocol": "http",
+    "latencyMs": 427,
+    "anonymity": "elite",
+    "lastChecked": "2027-01-02T05:18:59.087Z"
+  },
+  {
+    "proxy": "185.85.111.18:80",
+    "host": "185.85.111.18",
+    "port": 80,
+    "protocol": "http",
+    "latencyMs": 432,
+    "anonymity": "elite",
+    "lastChecked": "2027-01-02T05:18:53.737Z"
+  },
+  {
+    "proxy": "195.114.209.50:80",
+    "host": "195.114.209.50",
+    "port": 80,
+    "protocol": "http",
+    "latencyMs": 432,
+    "anonymity": "elite",
+    "lastChecked": "2027-01-02T05:18:54.097Z"
+  },
+  {
+    "proxy": "91.107.248.7:80",
+    "host": "91.107.248.7",
+    "port": 80,
+    "protocol": "http",
+    "latencyMs": 436,
+    "anonymity": "elite",
+    "lastChecked": "2027-01-02T05:19:04.461Z"
+  },
+  {
+    "proxy": "83.168.74.163:8080",
+    "host": "83.168.74.163",
     "port": 8080,
     "protocol": "http",
-    "latencyMs": 960,
+    "latencyMs": 450,
     "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:45.641Z"
+    "lastChecked": "2027-01-02T05:19:04.222Z"
+  },
+  {
+    "proxy": "197.164.101.10:1981",
+    "host": "197.164.101.10",
+    "port": 1981,
+    "protocol": "http",
+    "latencyMs": 456,
+    "anonymity": "elite",
+    "lastChecked": "2027-01-02T05:18:54.204Z"
+  },
+  {
+    "proxy": "187.19.200.121:8080",
+    "host": "187.19.200.121",
+    "port": 8080,
+    "protocol": "http",
+    "latencyMs": 457,
+    "anonymity": "elite",
+    "lastChecked": "2027-01-02T05:18:54.025Z"
+  },
+  {
+    "proxy": "139.162.78.109:8080",
+    "host": "139.162.78.109",
+    "port": 8080,
+    "protocol": "http",
+    "latencyMs": 459,
+    "anonymity": "elite",
+    "lastChecked": "2027-01-02T05:18:49.039Z"
+  },
+  {
+    "proxy": "18.230.23.72:7013",
+    "host": "18.230.23.72",
+    "port": 7013,
+    "protocol": "http",
+    "latencyMs": 459,
+    "anonymity": "elite",
+    "lastChecked": "2027-01-02T05:18:50.147Z"
+  },
+  {
+    "proxy": "18.230.23.72:7703",
+    "host": "18.230.23.72",
+    "port": 7703,
+    "protocol": "http",
+    "latencyMs": 460,
+    "anonymity": "elite",
+    "lastChecked": "2027-01-02T05:18:50.148Z"
+  },
+  {
+    "proxy": "79.110.202.131:8081",
+    "host": "79.110.202.131",
+    "port": 8081,
+    "protocol": "http",
+    "latencyMs": 462,
+    "anonymity": "elite",
+    "lastChecked": "2027-01-02T05:19:02.409Z"
+  },
+  {
+    "proxy": "77.242.177.57:3128",
+    "host": "77.242.177.57",
+    "port": 3128,
+    "protocol": "http",
+    "latencyMs": 466,
+    "anonymity": "elite",
+    "lastChecked": "2027-01-02T05:19:02.262Z"
+  },
+  {
+    "proxy": "115.239.234.43:7302",
+    "host": "115.239.234.43",
+    "port": 7302,
+    "protocol": "http",
+    "latencyMs": 468,
+    "anonymity": "elite",
+    "lastChecked": "2027-01-02T05:18:44.119Z"
+  },
+  {
+    "proxy": "62.193.108.141:1981",
+    "host": "62.193.108.141",
+    "port": 1981,
+    "protocol": "http",
+    "latencyMs": 474,
+    "anonymity": "elite",
+    "lastChecked": "2027-01-02T05:19:02.073Z"
+  },
+  {
+    "proxy": "212.175.50.71:8085",
+    "host": "212.175.50.71",
+    "port": 8085,
+    "protocol": "http",
+    "latencyMs": 479,
+    "anonymity": "elite",
+    "lastChecked": "2027-01-02T05:18:56.040Z"
+  },
+  {
+    "proxy": "152.230.215.123:80",
+    "host": "152.230.215.123",
+    "port": 80,
+    "protocol": "http",
+    "latencyMs": 499,
+    "anonymity": "elite",
+    "lastChecked": "2027-01-02T05:18:49.106Z"
+  },
+  {
+    "proxy": "35.43.85.195:27119",
+    "host": "35.43.85.195",
+    "port": 27119,
+    "protocol": "http",
+    "latencyMs": 532,
+    "anonymity": "elite",
+    "lastChecked": "2027-01-02T05:18:58.297Z"
+  },
+  {
+    "proxy": "52.27.174.25:3128",
+    "host": "52.27.174.25",
+    "port": 3128,
+    "protocol": "http",
+    "latencyMs": 536,
+    "anonymity": "elite",
+    "lastChecked": "2027-01-02T05:19:01.749Z"
+  },
+  {
+    "proxy": "43.202.114.177:23572",
+    "host": "43.202.114.177",
+    "port": 23572,
+    "protocol": "http",
+    "latencyMs": 562,
+    "anonymity": "elite",
+    "lastChecked": "2027-01-02T05:18:59.216Z"
+  },
+  {
+    "proxy": "16.51.5.77:10800",
+    "host": "16.51.5.77",
+    "port": 10800,
+    "protocol": "http",
+    "latencyMs": 573,
+    "anonymity": "elite",
+    "lastChecked": "2027-01-02T05:18:49.210Z"
+  },
+  {
+    "proxy": "187.190.58.124:8080",
+    "host": "187.190.58.124",
+    "port": 8080,
+    "protocol": "http",
+    "latencyMs": 580,
+    "anonymity": "elite",
+    "lastChecked": "2027-01-02T05:18:54.169Z"
+  },
+  {
+    "proxy": "95.66.138.21:8880",
+    "host": "95.66.138.21",
+    "port": 8880,
+    "protocol": "http",
+    "latencyMs": 582,
+    "anonymity": "elite",
+    "lastChecked": "2027-01-02T05:19:05.123Z"
+  },
+  {
+    "proxy": "196.1.93.16:80",
+    "host": "196.1.93.16",
+    "port": 80,
+    "protocol": "http",
+    "latencyMs": 598,
+    "anonymity": "elite",
+    "lastChecked": "2027-01-02T05:18:54.274Z"
+  },
+  {
+    "proxy": "38.156.238.96:999",
+    "host": "38.156.238.96",
+    "port": 999,
+    "protocol": "http",
+    "latencyMs": 602,
+    "anonymity": "elite",
+    "lastChecked": "2027-01-02T05:18:58.884Z"
+  },
+  {
+    "proxy": "189.126.211.62:8080",
+    "host": "189.126.211.62",
+    "port": 8080,
+    "protocol": "http",
+    "latencyMs": 622,
+    "anonymity": "elite",
+    "lastChecked": "2027-01-02T05:18:54.220Z"
+  },
+  {
+    "proxy": "100.6.81.109:8888",
+    "host": "100.6.81.109",
+    "port": 8888,
+    "protocol": "https",
+    "latencyMs": 627,
+    "anonymity": "elite",
+    "lastChecked": "2027-01-02T05:19:05.454Z"
+  },
+  {
+    "proxy": "170.244.27.143:8888",
+    "host": "170.244.27.143",
+    "port": 8888,
+    "protocol": "http",
+    "latencyMs": 631,
+    "anonymity": "elite",
+    "lastChecked": "2027-01-02T05:18:49.295Z"
+  },
+  {
+    "proxy": "139.59.1.14:80",
+    "host": "139.59.1.14",
+    "port": 80,
+    "protocol": "http",
+    "latencyMs": 633,
+    "anonymity": "elite",
+    "lastChecked": "2027-01-02T05:18:49.214Z"
+  },
+  {
+    "proxy": "195.62.50.254:8080",
+    "host": "195.62.50.254",
+    "port": 8080,
+    "protocol": "http",
+    "latencyMs": 634,
+    "anonymity": "elite",
+    "lastChecked": "2027-01-02T05:18:54.469Z"
+  },
+  {
+    "proxy": "181.143.237.211:8085",
+    "host": "181.143.237.211",
+    "port": 8085,
+    "protocol": "http",
+    "latencyMs": 636,
+    "anonymity": "elite",
+    "lastChecked": "2027-01-02T05:18:51.632Z"
+  },
+  {
+    "proxy": "195.5.168.195:8080",
+    "host": "195.5.168.195",
+    "port": 8080,
+    "protocol": "http",
+    "latencyMs": 636,
+    "anonymity": "elite",
+    "lastChecked": "2027-01-02T05:18:54.341Z"
+  },
+  {
+    "proxy": "201.7.31.179:8080",
+    "host": "201.7.31.179",
+    "port": 8080,
+    "protocol": "http",
+    "latencyMs": 647,
+    "anonymity": "elite",
+    "lastChecked": "2027-01-02T05:18:54.648Z"
+  },
+  {
+    "proxy": "128.199.202.122:8080",
+    "host": "128.199.202.122",
+    "port": 8080,
+    "protocol": "http",
+    "latencyMs": 650,
+    "anonymity": "elite",
+    "lastChecked": "2027-01-02T05:18:47.644Z"
+  },
+  {
+    "proxy": "38.80.12.142:999",
+    "host": "38.80.12.142",
+    "port": 999,
+    "protocol": "http",
+    "latencyMs": 654,
+    "anonymity": "elite",
+    "lastChecked": "2027-01-02T05:18:59.261Z"
+  },
+  {
+    "proxy": "195.62.50.208:8080",
+    "host": "195.62.50.208",
+    "port": 8080,
+    "protocol": "http",
+    "latencyMs": 655,
+    "anonymity": "elite",
+    "lastChecked": "2027-01-02T05:18:54.332Z"
+  },
+  {
+    "proxy": "13.239.253.213:33039",
+    "host": "13.239.253.213",
+    "port": 33039,
+    "protocol": "http",
+    "latencyMs": 656,
+    "anonymity": "elite",
+    "lastChecked": "2027-01-02T05:18:48.643Z"
+  },
+  {
+    "proxy": "103.68.84.25:8889",
+    "host": "103.68.84.25",
+    "port": 8889,
+    "protocol": "http",
+    "latencyMs": 665,
+    "anonymity": "elite",
+    "lastChecked": "2027-01-02T05:18:44.513Z"
+  },
+  {
+    "proxy": "8.215.101.200:7777",
+    "host": "8.215.101.200",
+    "port": 7777,
+    "protocol": "http",
+    "latencyMs": 676,
+    "anonymity": "elite",
+    "lastChecked": "2027-01-02T05:19:04.247Z"
+  },
+  {
+    "proxy": "205.234.123.108:8080",
+    "host": "205.234.123.108",
+    "port": 8080,
+    "protocol": "http",
+    "latencyMs": 686,
+    "anonymity": "elite",
+    "lastChecked": "2027-01-02T05:18:55.502Z"
+  },
+  {
+    "proxy": "45.186.23.2:8080",
+    "host": "45.186.23.2",
+    "port": 8080,
+    "protocol": "http",
+    "latencyMs": 692,
+    "anonymity": "elite",
+    "lastChecked": "2027-01-02T05:18:59.473Z"
+  },
+  {
+    "proxy": "15.232.45.244:40795",
+    "host": "15.232.45.244",
+    "port": 40795,
+    "protocol": "http",
+    "latencyMs": 719,
+    "anonymity": "elite",
+    "lastChecked": "2027-01-02T05:18:49.321Z"
+  },
+  {
+    "proxy": "15.232.45.244:54261",
+    "host": "15.232.45.244",
+    "port": 54261,
+    "protocol": "http",
+    "latencyMs": 719,
+    "anonymity": "elite",
+    "lastChecked": "2027-01-02T05:18:49.321Z"
+  },
+  {
+    "proxy": "223.204.197.1:8081",
+    "host": "223.204.197.1",
+    "port": 8081,
+    "protocol": "http",
+    "latencyMs": 720,
+    "anonymity": "elite",
+    "lastChecked": "2027-01-02T05:18:57.372Z"
+  },
+  {
+    "proxy": "52.195.147.51:49613",
+    "host": "52.195.147.51",
+    "port": 49613,
+    "protocol": "http",
+    "latencyMs": 735,
+    "anonymity": "elite",
+    "lastChecked": "2027-01-02T05:19:01.946Z"
+  },
+  {
+    "proxy": "34.122.187.196:80",
+    "host": "34.122.187.196",
+    "port": 80,
+    "protocol": "http",
+    "latencyMs": 737,
+    "anonymity": "elite",
+    "lastChecked": "2027-01-02T05:18:58.012Z"
+  },
+  {
+    "proxy": "51.94.221.175:10707",
+    "host": "51.94.221.175",
+    "port": 10707,
+    "protocol": "http",
+    "latencyMs": 758,
+    "anonymity": "elite",
+    "lastChecked": "2027-01-02T05:19:01.970Z"
+  },
+  {
+    "proxy": "217.198.9.120:80",
+    "host": "217.198.9.120",
+    "port": 80,
+    "protocol": "http",
+    "latencyMs": 774,
+    "anonymity": "elite",
+    "lastChecked": "2027-01-02T05:18:56.955Z"
+  },
+  {
+    "proxy": "195.62.50.209:8080",
+    "host": "195.62.50.209",
+    "port": 8080,
+    "protocol": "http",
+    "latencyMs": 796,
+    "anonymity": "elite",
+    "lastChecked": "2027-01-02T05:18:54.624Z"
+  },
+  {
+    "proxy": "139.227.221.198:8085",
+    "host": "139.227.221.198",
+    "port": 8085,
+    "protocol": "http",
+    "latencyMs": 808,
+    "anonymity": "elite",
+    "lastChecked": "2027-01-02T05:18:49.388Z"
+  },
+  {
+    "proxy": "203.19.38.114:1080",
+    "host": "203.19.38.114",
+    "port": 1080,
+    "protocol": "http",
+    "latencyMs": 862,
+    "anonymity": "elite",
+    "lastChecked": "2027-01-02T05:18:55.510Z"
+  },
+  {
+    "proxy": "189.90.248.95:8080",
+    "host": "189.90.248.95",
+    "port": 8080,
+    "protocol": "http",
+    "latencyMs": 865,
+    "anonymity": "elite",
+    "lastChecked": "2027-01-02T05:18:54.612Z"
+  },
+  {
+    "proxy": "8.219.97.248:80",
+    "host": "8.219.97.248",
+    "port": 80,
+    "protocol": "http",
+    "latencyMs": 865,
+    "anonymity": "elite",
+    "lastChecked": "2027-01-02T05:19:04.440Z"
+  },
+  {
+    "proxy": "97.74.87.226:80",
+    "host": "97.74.87.226",
+    "port": 80,
+    "protocol": "http",
+    "latencyMs": 871,
+    "anonymity": "elite",
+    "lastChecked": "2027-01-02T05:19:05.432Z"
+  },
+  {
+    "proxy": "187.149.229.88:999",
+    "host": "187.149.229.88",
+    "port": 999,
+    "protocol": "http",
+    "latencyMs": 882,
+    "anonymity": "elite",
+    "lastChecked": "2027-01-02T05:18:54.481Z"
+  },
+  {
+    "proxy": "103.151.20.131:80",
+    "host": "103.151.20.131",
+    "port": 80,
+    "protocol": "http",
+    "latencyMs": 901,
+    "anonymity": "elite",
+    "lastChecked": "2027-01-02T05:18:44.493Z"
+  },
+  {
+    "proxy": "43.213.79.120:53553",
+    "host": "43.213.79.120",
+    "port": 53553,
+    "protocol": "http",
+    "latencyMs": 905,
+    "anonymity": "elite",
+    "lastChecked": "2027-01-02T05:18:59.564Z"
+  },
+  {
+    "proxy": "42.96.15.210:60001",
+    "host": "42.96.15.210",
+    "port": 60001,
+    "protocol": "http",
+    "latencyMs": 909,
+    "anonymity": "elite",
+    "lastChecked": "2027-01-02T05:18:59.766Z"
+  },
+  {
+    "proxy": "103.161.113.42:8889",
+    "host": "103.161.113.42",
+    "port": 8889,
+    "protocol": "http",
+    "latencyMs": 926,
+    "anonymity": "elite",
+    "lastChecked": "2027-01-02T05:18:44.739Z"
   },
   {
     "proxy": "103.231.78.36:80",
     "host": "103.231.78.36",
     "port": 80,
     "protocol": "http",
-    "latencyMs": 962,
+    "latencyMs": 932,
     "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:37.204Z"
+    "lastChecked": "2027-01-02T05:18:44.557Z"
   },
   {
-    "proxy": "8.211.180.103:1080",
-    "host": "8.211.180.103",
-    "port": 1080,
+    "proxy": "192.189.94.12:8181",
+    "host": "192.189.94.12",
+    "port": 8181,
     "protocol": "http",
-    "latencyMs": 969,
+    "latencyMs": 933,
     "anonymity": "elite",
-    "lastChecked": "2027-01-02T04:48:56.370Z"
+    "lastChecked": "2027-01-02T05:18:54.603Z"
+  },
+  {
+    "proxy": "201.87.244.226:5050",
+    "host": "201.87.244.226",
+    "port": 5050,
+    "protocol": "https",
+    "latencyMs": 952,
+    "anonymity": "elite",
+    "lastChecked": "2027-01-02T05:19:09.894Z"
+  },
+  {
+    "proxy": "187.149.229.88:999",
+    "host": "187.149.229.88",
+    "port": 999,
+    "protocol": "https",
+    "latencyMs": 954,
+    "anonymity": "elite",
+    "lastChecked": "2027-01-02T05:19:09.537Z"
+  },
+  {
+    "proxy": "51.16.4.39:55343",
+    "host": "51.16.4.39",
+    "port": 55343,
+    "protocol": "http",
+    "latencyMs": 955,
+    "anonymity": "elite",
+    "lastChecked": "2027-01-02T05:19:02.004Z"
+  },
+  {
+    "proxy": "103.216.51.2:8080",
+    "host": "103.216.51.2",
+    "port": 8080,
+    "protocol": "http",
+    "latencyMs": 956,
+    "anonymity": "elite",
+    "lastChecked": "2027-01-02T05:18:44.577Z"
+  },
+  {
+    "proxy": "51.16.4.39:25298",
+    "host": "51.16.4.39",
+    "port": 25298,
+    "protocol": "http",
+    "latencyMs": 959,
+    "anonymity": "elite",
+    "lastChecked": "2027-01-02T05:19:02.009Z"
+  },
+  {
+    "proxy": "103.65.237.92:5678",
+    "host": "103.65.237.92",
+    "port": 5678,
+    "protocol": "http",
+    "latencyMs": 972,
+    "anonymity": "elite",
+    "lastChecked": "2027-01-02T05:18:44.610Z"
+  },
+  {
+    "proxy": "115.127.31.66:8080",
+    "host": "115.127.31.66",
+    "port": 8080,
+    "protocol": "http",
+    "latencyMs": 974,
+    "anonymity": "elite",
+    "lastChecked": "2027-01-02T05:18:44.625Z"
+  },
+  {
+    "proxy": "212.112.115.211:3128",
+    "host": "212.112.115.211",
+    "port": 3128,
+    "protocol": "http",
+    "latencyMs": 995,
+    "anonymity": "elite",
+    "lastChecked": "2027-01-02T05:18:56.429Z"
+  },
+  {
+    "proxy": "13.203.208.22:472",
+    "host": "13.203.208.22",
+    "port": 472,
+    "protocol": "http",
+    "latencyMs": 998,
+    "anonymity": "elite",
+    "lastChecked": "2027-01-02T05:18:48.643Z"
   }
 ]
